@@ -1,0 +1,10 @@
+Our project is run on look back ip address. So, to get the ip address we need to run the command prompt to navigate to the local project files(ids3) and 
+run the app.py file with the command of "python app.py". After executing the command it will show the ip addresses where the app is running and also will
+show the status of the server which will also be in running state. Now, using the local browser to use the ip address we will get to the active app and 
+see the user interface(frontend ui) of the prototype. In the interface we will see two interactive options where one is pcap files uploading option and the 
+second one is, analyze traffic option. For the pcap files, we sourced some files which we already added in the project folder which will help us demonstrate 
+different scenarios of the usage of the prototype by using the deep learning models that we trained previously to analyze traffics. by going through the app,
+we can see that, there are various visual representation of the analysis such as the detailed analysis view of an individual pcap file can be seen in the dashboard.
+There is also and alert system included in the app which will alert the admin about the intrusion with some details about the threats through the email that the user has 
+given to the system. The future implementation or improvement of the prototype will be to include this system directly into the router so that the system could analyze
+traffic using real time data.

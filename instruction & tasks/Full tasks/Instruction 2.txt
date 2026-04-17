@@ -1,0 +1,20 @@
+﻿In your presentations you must convince the audience that the work you have done is substantial, high quality and relevant for your major, and that you have applied appropriate processes to complete the work. Each presentation will be time-limited (to be confirmed during the term). Therefore, you must design your presentation to convey the key aspects of your project, taking into account the audience and time limitations. While the content/structure of your presentation is mainly your choice, it must at least include:
+	1. Identification of your project topic, mentor, group members and major contributions of group members.
+	2. Reflection on technical challenges, for example, what new things did you learn, what was difficult, how did you solve problems.
+	3. Demonstration of the system you develop or problem solved.
+
+Your Final Presentation is expected to demonstrate the technical depth you have achieved across the entire project.
+
+You will be marked based on:
+1. Content quality and relevance [6 marks, Group]. For example: sufficient technical depth, appropriate contributions presented, interesting and clearly explained content, reflections on learnings.
+2. Demonstration of prototype/system [5 marks, Group]. For example: appropriate technologies are chosen and shown; demonstrates application of knowledge and skills.
+3. Presentation organisation and flow [2 marks, Group]. For example: keeping to time limit, preparedness, visual aids, quality of demonstrations.
+4. Presentation skills [2 marks, Individual]. For example: speaking skills, confidence, responding to questions, demonstrated understanding of the content.
+
+TASKS
+1. Your title slide must have the same information as the template, and each slide must have your group number (e.g. in the footer).
+2. Presentation should be for 23 minutes.
+3. Use the Title slide to quickly introduce your topic, mention your project mentor and group number, and list the student names.
+4. See the Assessment Criteria to determine what content should be in your presentation. Focus should be on technical details; while aspects of project management may be mentioned, it is not necessary (e.g. you do not need to present your project plan or Gantt chart).
+6. Ensure your group number is correct and mentioned at the start of the presentation, and clearly visible on each slide. Evaluators give group marks based on the group number.
+

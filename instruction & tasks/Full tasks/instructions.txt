@@ -1,0 +1,24 @@
+Your Final Report must document technical artefacts of the entire project. The content may vary depending on the chosen topicand the problem being addressed. As well as the technical artefacts, all Final Reports must include an overview of the entireproject and an evaluation of the ethical and professional issues encountered during the project and/or envisaged in the future.The following are example technical artefacts that may be included in a Final Report.
+	1.Detailed description of the problem from a business and technical perspective
+	2.Review of existing/competing literature
+	3.Identification, selection and justification of appropriate network and security technologies to solve the problem
+	4.Specification of requirements, for example, functional, usability, reliability, performance, security
+	5.Logical and/or physical network designs
+	6.Design of network/security architectures, protocols or algorithms
+	7.Network and security policies, for example, disaster recovery plan, password policies, business continuity plan
+	8.Risk assessment
+	9.Recommended security controls to solve the problem
+	10.Rapid prototype of a solution to the problem
+	11.Results from security/penetration testing on a system
+	12.Deployment of network/security components, for example, database/web servers in the cloud
+
+
+
+Your Final Report will be marked based on:
+	1.Problem definition. You must give a clear and concise statement of the problem your project is attempting to solve.
+	2.Approach. The methodologies, tools and techniques you use to solve the problem must be appropriate.
+	3.Solution quality and depth. Your solution must demonstrate an investigation into significant depth and the resulting outputs must be of quality expected of a graduate.
+	4.Evaluation of ethical and professional issues. Your evaluation must demonstrate understanding of the issues and must identify appropriate strategies for handling the 	issues.
+	5.Presentation. For example, formatting, grammar, referencing.
+
+

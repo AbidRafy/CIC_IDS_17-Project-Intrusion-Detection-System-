@@ -1,0 +1,12 @@
+1. Project plan- 
+2. Literature Review-
+3. Lab setup-
+4. Design Report-
+5. data_preprocessing.ipynb-
+6. pcap_conversion.py-
+7. model_training.ipynb-
+8. Risk assessment Report-
+9. Risk assessment table-
+10.Prototype(app folder link)-
+11.sample_flow_data.csv-
+12.Training log report- 
